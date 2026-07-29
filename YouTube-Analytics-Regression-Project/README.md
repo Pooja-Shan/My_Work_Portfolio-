@@ -17,14 +17,13 @@ This dataset was originally sourced from Kaggle (this dataset is currently unava
 - Multiple Linear Regression  
 
 **Key Challenges Addressed -**  
-- Multicollinearity  
 - Scale Bias in engagement metrics  
 
 **Enhancement -**  
 - Introduced **`Engagement Rate`** as a normalized metric
 
 **Data Visualization -**
-- Built a Power BI report with a scatter plot, key KPIs, funnel chart and text boxes
+- Built a Power BI report with a scatter plot, key KPIs, funnel chart, and text boxes
 
 
 ### 🔍 **Key Insights -**  
